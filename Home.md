@@ -220,8 +220,6 @@ The [Raspberry Pi website has great documentation](https://www.raspberrypi.com/d
      systemctl status icecast2
      ```
    - Now that we have a web server and Icecast installed, we can access the Icecast stream interface at port 8000 of your Pi. Go to `http://192.168.0.34:8000/` (use the IP address of your Pi) to see the status page of your stream. There will be nothing under "Server Status" because you have not started a stream yet. We have to install BUTT or a stream generator software to begin broadcasting.
-      <!-- ![[Screenshot 2023-11-24 at 2.02.18 PM.png|400]] -->
-     ![Icecast Status Page](/manual_images/Screenshot%202023-11-24%20at%202.02.18%20PM.png)
 
 3. Download and configure BUTT, the stream generator.
 
@@ -245,9 +243,6 @@ The [Raspberry Pi website has great documentation](https://www.raspberrypi.com/d
      butt
      ```
    - Go to `Settings` > `Main` > `Server Settings` > `Add` to add a server and link your BUTT broadcast to your Icecast2 stream.
-      <!-- ![Screenshot 2023-11-24 at 2.05.43 PM.png] -->
-
-     ![BUTT Settings](manual_images/Screenshot%202023-11-24%20at%202.05.43%20PM.png)
 
      - **Name**: the name of your radio
      - **Address**: `localhost` or the IP address of your Pi
@@ -279,9 +274,6 @@ If you want to stream pre-recorded media, like a playlist, you should connect VL
 2. Download VB-Cable VAC from the [website](https://vb-audio.com/Cable/). This is currently only available on Windows and MacOS. For Linux, try [Jack Audio Connection Kit (JACK)](https://jackaudio.org/).
 
    - Open the VB-Cable application and change `Latency` to `7168 smp`. This will help synchronize the audio from VLC to the Icecast stream so we can hear the media from VLC on the stream.
-     <!-- ![[Screenshot 2023-11-25 at 2.31.16 AM.png|400]] -->
-
-   ![VB-Cable application](manual_images/Screenshot%202023-11-25%20at%202.31.16%20AM.png)
 
 3. Open VLC and upload some media to the `Playlist`. Go to `Audio` > `Audio Device` and choose `VB-Cable` or the name of the VAC you are using. This will output the media from VLC to the VAC.
 4. Open BUTT and go to `Settings` > `Audio` to change the input devices.
@@ -289,8 +281,6 @@ If you want to stream pre-recorded media, like a playlist, you should connect VL
 5. Verify the media is streaming from VLC
    - Start you broadcast from BUTT and go to the link of your stream at `http://localhost:8000/stream`. You should be able to hear the media from VLC.
    - You can also view the input and output levels on the VB-Cable dashboard. It should be working fine as long as the numbers are constantly changing.
-      <!-- ![[Screenshot 2023-11-25 at 2.40.06 AM.png]] -->
-     ![VB-Cable input and ouput levels](manual_images/Screenshot%202023-11-25%20at%202.40.06%20AM.png)
 
 </div>
 <div id="optional-set-up-ssh">
@@ -323,14 +313,9 @@ Follow <a href="https://www.howtogeek.com/768053/how-to-ssh-into-your-raspberry-
      ```
 
      - Select `Interface Options`
-        <!-- ![[Screenshot 2023-11-24 at 1.31.41 PM.png|400]] -->
-
-       ![Raspberry Pi OS Interface Options menu](manual_images/Screenshot%202023-11-24%20at%201.31.41%20PM.png)
 
      - Select `SSH`. Then choose `Yes` when asked to enable SSH. Hit `Enter` on the confirmation box.
-        <!-- ![[Screenshot 2023-11-24 at 1.32.30 PM.png|400]] -->
 
-       ![Raspberry Pi OS SSH menu](manual_images/Screenshot%202023-11-24%20at%201.32.30%20PM.png)
 
      - Make sure you select `Finish` at the end
 
@@ -473,9 +458,6 @@ I provide steps to register with two free DDNS providers, No-IP and DuckDNS. No-
 
    - Create an account on [Duck DNS](https://www.duckdns.org/) or sign in with an existing account.
    - Once you are logged in, you will see the section to add a domain. Choose a subdomain name and click `Add Domain`.
-      <!-- ![[Capture-2023-11-24-175259.png|500]] -->
-
-     ![DuckDNS add domain section](manual_images/Capture-2023-11-24-175259.png)
 
    - You should your router's public IP address automatically filled next the domain name. You can find your router's public IP address by through an [online IP address checker](https://www.whatismyip.com/).
 
@@ -504,9 +486,6 @@ I provide steps to register with two free DDNS providers, No-IP and DuckDNS. No-
 
      - Replace `YOUR_DOMAIN` with the DuckDNS subdomain associated with your Pi (ex `http://radio.duckdns.org`).
      - Replace `YOUR_TOKEN` with the token provided on your DuckDNS account page.
-        <!-- ![[Screenshot 2023-11-24 at 6.10.26 PM.png]] -->
-
-       ![Duck DNS token](manual_images/Screenshot%202023-11-24%20at%206.10.26%20PM.png)
 
      - The API will detect the IP address automatically so there is no need to enter an IP address.
 

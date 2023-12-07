@@ -4,32 +4,6 @@
 𞠕 Last updated on 11.30.2023
 
 ---
-
-<section id="toc-container">
-
-<button on:click={toggleToc}>Table of Contents</button>
-
-<div id="toc">
-
-1. [Setting Intentions](#setting-intentions)
-2. [Network Overview](#network-overview)
-   - [The Network](#the-network)
-   - [The Internet Radio Toolchain](#the-internet-radio-toolchain)
-3. [Materials](#materials)
-4. [Building a Local Radio](#building-a-local-radio)
-   - [Set up the Online Radio Toolchain](#set-up-the-online-radio-toolchain)
-   - [Optional: Stream VLC to BUTT](#optional-stream-vlc-to-butt)
-   - [Optional: Set up SSH](#optional-set-up-ssh)
-5. [Configuring the Public Radio](#configuring-the-public-radio)
-   - [Set Up Port Forwarding](#set-up-port-forwarding)
-   - [Set up Dynamic DNS (DDNS)](#set-up-dynamic-dns)
-   - [Update Firewall Settings](#update-firewall-settings)
-   - [Optional: Use a Custom Domain](#optional-use-a-custom-domain)
-   - [Optional: Set Up SSL](#optional-set-up-ssl)
-6. [Glossary](#glossary)
-
-</div>
-
 </section>
 
 <section id="setting-intentions">
